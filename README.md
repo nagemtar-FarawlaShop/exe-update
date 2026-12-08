@@ -1,5 +1,9 @@
-# Syria 360 Windows updates
+# إصدارات Syria 360 لـ Windows
 
-This repository is reserved for public Windows installer releases and Electron update metadata for Syria 360. The source code remains in the private `nagemtar-FarawlaShop/exe` repository.
+هذا المستودع مخصص لملفات إصدار Windows وبيانات الإصدار فقط. يبقى السورس في المستودع الخاص `nagemtar-FarawlaShop/exe`.
 
-Release assets are generated from the private source repository's Windows build workflow. Installed NSIS builds check for signed update metadata and ask before downloading/installing an update. Do not upload secrets, source code, or private configuration here.
+الإصدار الحالي `v0.1.0` نسخة أولية لواجهة WinForms وإدارة المخزون. يحتوي ملفًا مستقلًا لمعمارية Windows x64 وآخر لـ Windows ARM64. اختر الملف المطابق لمعالج جهازك من [صفحة أحدث إصدار](https://github.com/nagemtar-FarawlaShop/exe-updates/releases/latest).
+
+النسخة الحالية لا تحتوي فاحص تحديث مدمجًا؛ تنزيل الإصدارات يتم يدويًا من صفحة الإصدار. لا ترفع شيفرة المصدر أو الأسرار أو إعدادات خاصة إلى هذا المستودع.
+
+تحديثات تطبيق Android منفصلة وتستمر عبر Expo EAS OTA في مستودع `syria360`.
