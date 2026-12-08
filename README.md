@@ -6,17 +6,18 @@
 
 النسخة الأولية لإدارة المخزون. اختر `win-x64` لأجهزة Intel وAMD، أو `win-arm64` لأجهزة Windows بمعالج ARM.
 
-### ملفات EXE
+### حزم ZIP — الخيار الموصى به للتنزيل من Android
+
+قد يحفظ Android ملف EXE المباشر بامتداد `.bin`. نزّل ZIP المطابق لمعمارية جهاز Windows، ثم فكّه على الكمبيوتر لتحصل على EXE بالاسم والامتداد الصحيحين.
+
+- [ZIP x64](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-x64.zip)
+- [ZIP ARM64](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-arm64.zip)
+
+### ملفات EXE للتنزيل المباشر
 
 - [EXE x64](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-x64.exe)
 - [EXE ARM64](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-arm64.exe)
 
-### حزم ZIP
-
-إذا حفظ تطبيق Android ملف EXE بامتداد `.bin`، نزّل ZIP المناسب إلى الكمبيوتر وفكّه؛ ستجد ملف EXE داخله بالاسم الصحيح.
-
-- [ZIP x64](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-x64.zip)
-- [ZIP ARM64](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-arm64.zip)
 - [release.json](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/release.json)
 - [SHA256SUMS.txt](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/SHA256SUMS.txt)
 
