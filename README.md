@@ -2,6 +2,8 @@
 
 هذا المستودع العام مخصص لملفات إصدارات Windows وبيانات التحديث. سورس التطبيق في المستودع الخاص [exe](https://github.com/nagemtar-FarawlaShop/exe). الخريطة المشتركة وتعليمات الوكلاء في [PROJECT_MAP_AR.md](PROJECT_MAP_AR.md) و[AGENTS.md](AGENTS.md) و[AI_AGENT_PROMPT_AR.md](AI_AGENT_PROMPT_AR.md).
 
+Syria 360 منتج واحد له عميل Android في `apk` وعميل Windows في `exe`. نفّذ كل ميزة جديدة في مصدري التطبيقين؛ هذا المستودع مخصص لنشر إصدار Windows وبيانات توزيعه، ولا يحتوي منطق ميزات التطبيق.
+
 ## الإصدار v0.1.0
 
 النسخة الأولية لإدارة المخزون. اختر `win-x64` لأجهزة Intel وAMD، أو `win-arm64` لأجهزة Windows بمعالج ARM.
@@ -23,6 +25,10 @@
 
 ## حالة OTA
 
-هذا هو مستودع إصدارات وتحديث Windows المقصود، لكن `v0.1.0` تنزيل يدوي فقط. `release.json` يحدد `downloadMode: manual` و`inAppUpdatesEnabled: false`. فاحص التحديث داخل تطبيق Windows، وطلب الموافقة قبل التنزيل والتثبيت، والتحقق الآمن من الحزمة لم تُنفذ بعد.
+الإصدار المنشور `v0.1.0` تنزيل يدوي؛ بيانه يحدد `downloadMode: manual` و`inAppUpdatesEnabled: false` لأن ملفه التنفيذي لا يحتوي فاحصًا. أُضيف في سورس `exe` زر فحص التحديث مع موافقة المستخدم والتحقق من المعمارية والحجم وSHA-256 ومساعد تبديل الملف.
 
-لا تذكر أن التطبيق يحدّث نفسه من هذا المستودع حتى يُنفذ المسار ويُختبر فعليًا على Windows. لا ترفع سورس التطبيق أو أسرارًا هنا. تحديث Android منفصل: Expo EAS عبر المستودع الخاص `apk`.
+عند تشغيل `publish-windows-ota.yml` في `exe` بنجاح، يرفع workflow EXE وZIP لكل من `win-x64` و`win-arm64` إلى GitHub Release، ثم يحدّث `release.json` و`channels/preview.json` أو `channels/production.json` في هذا الفرع. يحتاج `exe` إلى `EXE_UPDATE_TOKEN` بصلاحية `Contents: write` على هذا المستودع.
+
+أول إصدار يحوي الفاحص يجب تنزيله يدويًا وتثبيته مرة واحدة لأن `v0.1.0` لا يستطيع اكتساب الفاحص من نفسه. لم يُشغّل workflow الجديد ولم تُختبر الواجهة أو عملية الاستبدال على Windows فعليًا؛ لا تصف OTA بأنه منشور أو مختبر قبل ذلك. SHA-256 يكشف تلف التنزيل لكنه ليس توقيعًا مستقلًا للناشر. لا ترفع سورس التطبيق أو أسرارًا هنا.
+
+تحديث Android منفصل: `apk-update` يوجّه نشر JavaScript إلى Expo EAS في المستودع الخاص `apk`؛ ملف Windows EXE لا يعمل على Android.
