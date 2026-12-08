@@ -27,7 +27,7 @@ Syria 360 منتج واحد له عميل Android في `apk` وعميل Windows 
 
 الإصدار المنشور `v0.1.0` تنزيل يدوي؛ بيانه يحدد `downloadMode: manual` و`inAppUpdatesEnabled: false` لأن ملفه التنفيذي لا يحتوي فاحصًا. أُضيف في سورس `exe` زر فحص التحديث مع موافقة المستخدم والتحقق من المعمارية والحجم وSHA-256 ومساعد تبديل الملف.
 
-عند تشغيل `publish-windows-ota.yml` في `exe` بنجاح، يرفع workflow EXE وZIP لكل من `win-x64` و`win-arm64` إلى GitHub Release، ثم يحدّث `release.json` و`channels/preview.json` أو `channels/production.json` في هذا الفرع. يحتاج `exe` إلى `EXE_UPDATE_TOKEN` بصلاحية `Contents: write` على هذا المستودع.
+عند تشغيل `publish-windows-ota.yml` في `exe` بنجاح، يرفع workflow EXE وZIP لكل من `win-x64` و`win-arm64` إلى GitHub Release، ثم يحدّث `release.json` و`channels/preview.json` أو `channels/production.json` في هذا الفرع. يحتاج `exe` إلى `EXE_UPDATE_TOKEN` بصلاحية `Contents: write` على هذا المستودع. أنشئ بيئة GitHub `production` في `exe` وحدد مراجعين مطلوبين؛ workflow يطلب هذه البيئة لقناة الإنتاج قبل نشر الأصول والبيان.
 
 أول إصدار يحوي الفاحص يجب تنزيله يدويًا وتثبيته مرة واحدة لأن `v0.1.0` لا يستطيع اكتساب الفاحص من نفسه. لم يُشغّل workflow الجديد ولم تُختبر الواجهة أو عملية الاستبدال على Windows فعليًا؛ لا تصف OTA بأنه منشور أو مختبر قبل ذلك. SHA-256 يكشف تلف التنزيل لكنه ليس توقيعًا مستقلًا للناشر. لا ترفع سورس التطبيق أو أسرارًا هنا.
 

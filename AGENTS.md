@@ -7,7 +7,7 @@
 - عند إرسال التنزيل لمستخدم Android، اجعل ZIP الخيار الأول بدل رابط EXE المباشر. افحص أن الملف يفتح وأن داخله EXE بالاسم الصحيح وchecksum.
 - الإصدار المنشور الحالي `v0.1.0` يوزع EXE وZIP يدويًا، وبيانه يبقى `downloadMode: manual` و`inAppUpdatesEnabled: false` لأنه لا يحتوي فاحص التطبيق.
 - يحتوي سورس `exe` على فاحص قناتي `preview` و`production`. ينشئ سير `publish-windows-ota.yml` الأصول و`release.json` و`channels/{channel}.json`، ثم يحدث manifest القناة في الفرع `main`.
-- يحتاج سير النشر `EXE_UPDATE_TOKEN` في `exe` بصلاحية `Contents: write` على هذا المستودع. لا تخزن سرًا أو ملف توقيع هنا.
+- يحتاج سير النشر `EXE_UPDATE_TOKEN` في `exe` بصلاحية `Contents: write` على هذا المستودع. اربط قناة `production` ببيئة GitHub `production` في `exe` واضبط مراجعين مطلوبين قبل النشر. لا تخزن سرًا أو ملف توقيع هنا.
 - عند الإصدار، طابق النسخة والأصول والمعمارية وروابط GitHub وSHA-256. لا تحدّث manifest القناة قبل نجاح بناء النسختين وإنشاء أصول الإصدار.
 - الروابط الحالية تستخدم `exe-update`، لا `exe-updates`.
 - لا تغيّر اسم الأصل أو مخطط JSON من دون التحقق من جميع المستهلكين. افحص JSON والروابط والـchecksums قبل النشر.

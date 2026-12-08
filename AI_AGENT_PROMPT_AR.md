@@ -10,6 +10,6 @@
 
 الإصدار المنشور `v0.1.0` يدوي ولا يحتوي الفاحص؛ لذلك يبقى `downloadMode: manual` و`inAppUpdatesEnabled: false` في بيانه. سورس `exe` يحتوي فاحصًا يطلب الموافقة ويتحقق من المعمارية والحجم وSHA-256، ثم يستبدل EXE عبر مساعد. أول نسخة حديثة تحتاج تنزيلًا يدويًا مرة واحدة.
 
-ينشئ سير `publish-windows-ota.yml` في `exe` أصول EXE/ZIP وملف `release.json` ثم يحدّث `channels/preview.json` أو `channels/production.json` هنا. يحتاج السر `EXE_UPDATE_TOKEN` في `exe` بصلاحية `Contents: write` على هذا المستودع. لم يُشغّل السير بعد؛ لا تصف قناة بأنها منشورة حتى تظهر الأصول وملف القناة ويُختبر التحديث على Windows.
+ينشئ سير `publish-windows-ota.yml` في `exe` أصول EXE/ZIP وملف `release.json` ثم يحدّث `channels/preview.json` أو `channels/production.json` هنا. يحتاج السر `EXE_UPDATE_TOKEN` في `exe` بصلاحية `Contents: write` على هذا المستودع. قناة `production` تستخدم بيئة GitHub `production` في `exe`؛ يجب ضبط مراجعين مطلوبين فيها. لم يُشغّل السير بعد؛ لا تصف قناة بأنها منشورة حتى تظهر الأصول وملف القناة ويُختبر التحديث على Windows.
 
 عند تحديث الإصدار، طابق `release.json` وmanifest القناة مع أصول GitHub الفعلية، واستخدم روابط `exe-update`. حافظ على أسماء الملفات وSHA-256 الصحيحة. لا ترفع سورس أو أسرارًا. تحقّق من JSON وMarkdown والروابط، ثم اذكر ما نُشر فعليًا وما بقي يدويًا.
