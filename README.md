@@ -1,15 +1,27 @@
-# إصدارات Syria 360 لـ Windows
+# تحديثات وإصدارات تطبيق Windows — Syria 360
 
-هذا المستودع مخصص لملفات إصدار Windows وبيانات الإصدار فقط. يبقى سورس Windows في المستودع الخاص `exe`، وسورس Android في `apk`.
+هذا المستودع العام مخصص لملفات إصدارات Windows وبيانات التحديث. سورس التطبيق في المستودع الخاص [exe](https://github.com/nagemtar-FarawlaShop/exe). الخريطة المشتركة وتعليمات الوكلاء في [PROJECT_MAP_AR.md](PROJECT_MAP_AR.md) و[AGENTS.md](AGENTS.md) و[AI_AGENT_PROMPT_AR.md](AI_AGENT_PROMPT_AR.md).
 
-الإصدار الحالي `v0.1.0` نسخة أولية لإدارة المخزون. اختر ملف x64 لأجهزة Intel وAMD أو ARM64 لأجهزة Windows بمعالج ARM. على Windows يمكن تنزيل EXE مباشرةً:
+## الإصدار v0.1.0
 
-- [EXE x64](https://github.com/nagemtar-FarawlaShop/exe-updates/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-x64.exe)
-- [EXE ARM64](https://github.com/nagemtar-FarawlaShop/exe-updates/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-arm64.exe)
+النسخة الأولية لإدارة المخزون. اختر `win-x64` لأجهزة Intel وAMD، أو `win-arm64` لأجهزة Windows بمعالج ARM.
 
-إذا غيّر تطبيق Android امتداد EXE إلى BIN، نزّل حزمة ZIP المطابقة وفكّها على الكمبيوتر؛ ستجد بداخلها ملف EXE باسمه الصحيح:
+### ملفات EXE
 
-- [ZIP x64](https://github.com/nagemtar-FarawlaShop/exe-updates/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-x64.zip)
-- [ZIP ARM64](https://github.com/nagemtar-FarawlaShop/exe-updates/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-arm64.zip)
+- [EXE x64](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-x64.exe)
+- [EXE ARM64](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-arm64.exe)
 
-النسخة الحالية لا تحتوي فاحص تحديث مدمجًا؛ تنزيل الإصدارات يتم يدويًا. لا ترفع شيفرة المصدر أو الأسرار أو إعدادات خاصة إلى هذا المستودع. تحديثات Android منفصلة وتستمر عبر Expo EAS OTA في المستودع الخاص `apk`.
+### حزم ZIP
+
+إذا حفظ تطبيق Android ملف EXE بامتداد `.bin`، نزّل ZIP المناسب إلى الكمبيوتر وفكّه؛ ستجد ملف EXE داخله بالاسم الصحيح.
+
+- [ZIP x64](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-x64.zip)
+- [ZIP ARM64](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-arm64.zip)
+- [release.json](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/release.json)
+- [SHA256SUMS.txt](https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/SHA256SUMS.txt)
+
+## حالة OTA
+
+هذا هو مستودع إصدارات وتحديث Windows المقصود، لكن `v0.1.0` تنزيل يدوي فقط. `release.json` يحدد `downloadMode: manual` و`inAppUpdatesEnabled: false`. فاحص التحديث داخل تطبيق Windows، وطلب الموافقة قبل التنزيل والتثبيت، والتحقق الآمن من الحزمة لم تُنفذ بعد.
+
+لا تذكر أن التطبيق يحدّث نفسه من هذا المستودع حتى يُنفذ المسار ويُختبر فعليًا على Windows. لا ترفع سورس التطبيق أو أسرارًا هنا. تحديث Android منفصل: Expo EAS عبر المستودع الخاص `apk`.

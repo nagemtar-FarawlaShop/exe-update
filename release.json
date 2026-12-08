@@ -1,0 +1,32 @@
+{
+  "product": "Syria 360 Windows",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "channel": "preview",
+  "downloadMode": "manual",
+  "inAppUpdatesEnabled": false,
+  "builtWith": ".NET 10 WinForms",
+  "targets": {
+    "win-x64": {
+      "file": "Syria360-Windows-v0.1.0-win-x64.exe",
+      "url": "https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-x64.exe",
+      "sizeBytes": 58739836,
+      "sha256": "9ecd699b229627455d62cc92657dceb1aa7c0698657c46f25d4de9f98148ce61",
+      "zipFile": "Syria360-Windows-v0.1.0-win-x64.zip",
+      "zipUrl": "https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-x64.zip",
+      "zipSizeBytes": 58740056,
+      "zipSha256": "752482ce9e1d5023722bbf43054f34cdadf97f55b743da5aa7e6481dcb90963b"
+    },
+    "win-arm64": {
+      "file": "Syria360-Windows-v0.1.0-win-arm64.exe",
+      "url": "https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-arm64.exe",
+      "sizeBytes": 57483804,
+      "sha256": "6b4f567c0673f8517077ef295f24162e70a7f8a60f9ceacd7558cb3fc3bdffc4",
+      "zipFile": "Syria360-Windows-v0.1.0-win-arm64.zip",
+      "zipUrl": "https://github.com/nagemtar-FarawlaShop/exe-update/releases/download/v0.1.0/Syria360-Windows-v0.1.0-win-arm64.zip",
+      "zipSizeBytes": 57484028,
+      "zipSha256": "db83b05678073a07e30d2ad56fba17ade54ab6d698678f9fda9d486c5c96a80a"
+    }
+  },
+  "notesAr": "نسخة أولية لإدارة المخزون. لم تُختبر الواجهة على Windows بعد، والتحديثات داخل التطبيق غير متاحة في هذه النسخة. إذا حفظ تطبيق Android ملف EXE بامتداد BIN، نزّل ملف ZIP المطابق واستخرج EXE الأصلي."
+}
